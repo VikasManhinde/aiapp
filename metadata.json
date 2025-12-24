@@ -1,0 +1,7 @@
+{
+  "name": "The Paradox Party Lab",
+  "description": "A high-energy social party game where users join via QR code, submit random words, and let a mysterious AI judge decide the 'winner' based on completely arbitrary and hilarious logic.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
